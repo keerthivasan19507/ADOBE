@@ -1,0 +1,15 @@
+{
+    "challenge": "Adobe Challenge 2",
+    "week": 1,
+    "recorded_at": "Fill after completing the assessment",
+    "ratings": {
+        "Programming fundamentals": "1-5",
+        "Problem-solving and logic": "1-5",
+        "Python basics": "1-5"
+    },
+    "answers": {
+        "q1_even_odd": "your answer",
+        "q2_loop": "your answer",
+        "q3_type": "your answer"
+    }
+}
